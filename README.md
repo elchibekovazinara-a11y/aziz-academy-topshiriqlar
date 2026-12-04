@@ -58,4 +58,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-03 13:13</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-04 15:12</sub>
